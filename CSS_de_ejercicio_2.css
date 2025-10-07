@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin-top: 30px;
+}
+
+.caja1{
+    border-top: red dashed 10px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    gap: 50px;
+    align-items: center;    
+}
+.caja1 img {
+    width: 500px;
+    height: auto;
+}
+
+.caja2{
+    border-top: blue dashed 10px;
+    border-bottom: blue dashed 10px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+}
+.caja2 img {
+    width: 500px;
+    height: 500px;
+}
+
+.caja3{
+    border-bottom: green dashed 10px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    gap: 50px;
+}
+.caja3 img {
+    width: 500px;
+    height: 500px;
+}
+
+.caja4{
+    border-bottom: purple dashed 10px;
+    padding: 15s0px;
+
+}
